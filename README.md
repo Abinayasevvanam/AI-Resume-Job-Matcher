@@ -220,7 +220,4 @@ typically at `http://localhost:8501`.
 - Comparison against multiple job descriptions at once.
 - Cloud deployment with user accounts and saved history.
 
-## Author
 
-Built as an academic/internship-preparation project by a 3rd-year
-B.Tech CSE (AI & Data Science) student.
